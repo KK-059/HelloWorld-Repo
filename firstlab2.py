@@ -1,0 +1,11 @@
+# input
+first_name=input('enter your first name: ')
+last_name=input('enter your last name: ')
+tech_id=input('enter your tech id: ')
+exp_date=input('When does your mav card expire? ')
+favourite_game=input("what's your favourite game?")
+social=input('Last 4 digits of your social security')
+pet=input('Whats your first pets name')
+pokemon = input('If you could own one pokemon, what would it be?')
+print(f'Name:{first_name} {last_name} \nTech.id:{tech_id} \nExperation Date: {exp_date}')
+print(f'your favourite game is: {favourite_game} \nLast 4 of your social security is:{social}\nYour first pet is {pet}. And you would have {pokemon} as your pokemon ')

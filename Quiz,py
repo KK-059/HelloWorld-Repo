@@ -1,0 +1,18 @@
+#year=input('Enter the Year: ')
+#month=input('Enter the month: ')
+#day=input('Enter the day: ')
+#print(f'The Date is {month} {day}, {year}')
+
+#first_name=input('Whats your first name? ')
+#age=input('whats your age? ')
+#print(f'Hello whats up {first_name}. {age} is a cool age!')
+
+#first_name = input("Enter your first name: ")
+#last_name = input("Enter your last name: ")
+#print(f'Hello {first_name} {last_name}. See you next time!')
+x=3
+y=7
+temp=x
+x=y
+y=temp
+print(f'x={x}, y={y}')
